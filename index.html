@@ -1,122 +1,1278 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#102b55"><title>PB JABBAR JUNIOR</title><meta name="description" content="Pembukuan PB JABBAR JUNIOR dengan tema navy neon, profil atlet dan foto">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07183f">
+<title>PB JABBAR JUNIOR</title>
+
 <style>
-:root{--navy:#07183f;--blue:#075eea;--bg:#061536;--line:#29477d;--red:#ff424e;--green:#08d879;--purple:#873cff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 8%,#174bba 0,transparent 32%),radial-gradient(ellipse at 88% 22%,#6427bd 0,transparent 30%),linear-gradient(145deg,#020b25,#071c49 55%,#020a20);background-attachment:fixed;font:15px system-ui;color:#f5f8ff;min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;background:repeating-linear-gradient(90deg,transparent 0 24%,#54a5ff 24.2% 24.35%,transparent 24.5% 49%),repeating-linear-gradient(0deg,transparent 0 32%,#54a5ff 32.2% 32.35%,transparent 32.5% 65%);mask-image:linear-gradient(to bottom,transparent,#000 25%,#000 85%,transparent)}
-header{background:linear-gradient(100deg,#061638ee,#123b83ee);color:white;padding:14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:3;border-bottom:1px solid #3e7dff;box-shadow:0 8px 24px #0008}
-h2,h3{margin:8px 0 14px}button{border:0;border-radius:12px;padding:10px 13px;background:linear-gradient(110deg,#075eea,#8a35f5);color:white;font-weight:750;box-shadow:0 5px 16px #064bba66}
-button.alt{background:#142957;color:#e9f1ff;border:1px solid #3d5f9c}button.del{background:linear-gradient(110deg,#b81739,#f04455)}
-nav{display:flex;overflow:auto;gap:6px;padding:9px;background:#06183beF;position:sticky;top:55px;z-index:2;border-bottom:1px solid #244b89}
-nav button{white-space:nowrap;background:#122a58;color:#dceaff;border:1px solid #31558e}nav button.active{background:linear-gradient(110deg,#006cff,#873cff);color:white}
-main{max-width:980px;margin:auto;padding:12px}.panel{background:linear-gradient(145deg,#0c2450ee,#071735f2);border:1px solid #294d87;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 10px 28px #0006}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px}.stat{background:linear-gradient(145deg,#075fe8,#192f9e);border:1px solid #4689ff;border-radius:14px;padding:12px;color:white;box-shadow:0 7px 18px #0005}.stat:nth-child(2){background:linear-gradient(145deg,#00b95d,#087b43)}.stat:nth-child(3){background:linear-gradient(145deg,#f07800,#d52d16)}.stat:nth-child(4){background:linear-gradient(145deg,#8d31ed,#4921b8)}.stat b{display:block;font-size:20px;margin-top:5px}
-.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1;min-width:0}.field{margin:9px 0}label{display:block;font-size:13px;font-weight:650;margin-bottom:5px}
-input,select,textarea{width:100%;padding:10px;border:1px solid #36588d;border-radius:10px;font:inherit;background:#081a3b;color:#f4f7ff}input::placeholder,textarea::placeholder{color:#9aafd2}textarea{min-height:65px}
-.item{padding:10px 0;border-bottom:1px solid #294775}.muted{color:#a9bfdf;font-size:13px}.red{color:var(--red);font-weight:700}.green{color:var(--green);font-weight:700}
-section{display:none}section.active{display:block}.hidden{display:none!important}.actions{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
-.notice{background:#fff6d9;padding:10px;border-radius:8px;font-size:13px;color:#684900}
-.login{max-width:430px;margin:5vh auto;padding:22px;background:linear-gradient(160deg,#06183bdc,#11145bdc),radial-gradient(circle at 50% 0,#146bff,#061536);border:1px solid #3982ff;box-shadow:0 15px 45px #0009;text-align:center}.login h2{font-size:28px;text-shadow:0 3px 12px #168cff}.login:before{content:"🏸  👑  🏸";display:block;font-size:42px;margin:8px auto 16px;text-shadow:0 0 18px #0af}.small{font-size:12px}.photo{width:54px;height:54px;border-radius:50%;object-fit:cover;background:#173568;border:2px solid #30baff;box-shadow:0 0 12px #147bff}
-.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:540px;font-size:13px}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
-@media(max-width:520px){main{padding:8px}.panel{padding:11px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.profileHero{display:flex;align-items:center;gap:14px;padding:14px;background:linear-gradient(110deg,#102d67,#20206d);border-radius:14px}.profileHero img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #35baff}.pill{display:inline-block;padding:4px 10px;border-radius:30px;background:#ffdb24;color:#1a1730;font-weight:800}.profileOverlay{position:fixed;inset:0;background:#02091ddd;z-index:20;overflow:auto;padding:16px}.profileBox{max-width:620px;margin:20px auto;background:linear-gradient(145deg,#0b2451,#081632);border:1px solid #3677ca;border-radius:18px;padding:18px}
-</style></head><body>
-<div id="login" class="login panel"><h2>👑 PB JABBAR JUNIOR 🏸</h2><p class="muted">Sistem pembukuan klub bulutangkis</p>
-<div class="field"><label>Email</label><input id="email" type="email" autocomplete="username"></div>
-<div class="field"><label>Password</label><input id="password" type="password" autocomplete="current-password"></div>
-<button style="width:100%" onclick="loginNow()">Masuk</button><p id="loginMsg" class="muted"></p></div>
-<div id="app" class="hidden"><header><div><b id="clubTitle">PB JABBAR JUNIOR</b><div class="small">Pembukuan klub bulutangkis</div></div><button class="alt" onclick="logoutNow()">Keluar</button></header>
-<nav id="nav">
-<button class="active" data-tab="dashboard">Dashboard</button><button data-tab="athletes">Atlet</button><button data-tab="payments">Pembayaran</button><button data-tab="expenses">Pengeluaran</button><button data-tab="funds">Pembagian Dana</button><button data-tab="reminders">Pengingat WA</button><button data-tab="reports">Laporan</button><button data-tab="settings">Pengaturan</button>
-</nav><main>
-<section id="dashboard" class="active">
-<div class="panel"><h3>🏸 Dashboard PB JABBAR JUNIOR</h3><label>Bulan</label><input id="dashMonth" type="month"><button onclick="render()">Tampilkan</button>
-<div class="grid" id="stats"></div><h3>Daftar tunggakan</h3><div id="arrears"></div><h3>Transaksi terbaru</h3><div id="recent"></div></div>
-<div class="panel"><h3>Saldo kumulatif sejak awal</h3><div id="cumulative" class="grid"></div><p class="muted">Sewa lapangan Rp600.000 per bulan disisihkan sebelum pembagian persentase. Pos saldo dihitung dari alokasi dikurangi pengeluaran sesuai kategori.</p></div>
+:root {
+  --navy:#07183f;
+  --blue:#075eea;
+  --purple:#873cff;
+  --bg:#061536;
+  --card:#102653;
+  --line:#29477d;
+  --white:#ffffff;
+  --muted:#aabbd8;
+  --green:#08d879;
+  --red:#ff424e;
+  --yellow:#ffc94a;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:var(--white);
+  background:
+    radial-gradient(circle at top right,#173c78 0,transparent 40%),
+    linear-gradient(145deg,#061536,#102b55);
+  min-height:100vh;
+}
+
+button,input,select,textarea {
+  font:inherit;
+}
+
+button {
+  border:0;
+  cursor:pointer;
+}
+
+header {
+  padding:18px;
+  background:#07183fee;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo {
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#ff4da6,#075eea);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  font-weight:bold;
+  border:2px solid white;
+}
+
+.header-title {
+  font-size:19px;
+  font-weight:bold;
+}
+
+.header-sub {
+  color:var(--muted);
+  font-size:12px;
+  margin-top:5px;
+}
+
+.container {
+  max-width:1100px;
+  margin:auto;
+  padding:16px;
+}
+
+.card {
+  background:linear-gradient(145deg,#142e5d,#0c2047);
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:16px;
+  margin-bottom:15px;
+  box-shadow:0 5px 18px #0003;
+}
+
+h2 {
+  font-size:18px;
+  margin:0 0 14px;
+}
+
+h3 {
+  font-size:15px;
+  margin:0 0 10px;
+}
+
+.muted {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+
+.stat {
+  padding:15px;
+  border-radius:13px;
+  background:#173768;
+  border:1px solid #31558c;
+}
+
+.stat-label {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.stat-value {
+  font-size:21px;
+  font-weight:bold;
+  margin-top:8px;
+  overflow-wrap:anywhere;
+}
+
+.menu {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:9px;
+  margin:15px 0;
+}
+
+.menu button {
+  min-height:76px;
+  border-radius:13px;
+  color:white;
+  background:#173768;
+  border:1px solid #31558c;
+  padding:10px 5px;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.menu button:active {
+  background:var(--blue);
+}
+
+.menu-icon {
+  display:block;
+  font-size:23px;
+  margin-bottom:7px;
+}
+
+input,select,textarea {
+  width:100%;
+  padding:12px;
+  margin:6px 0 12px;
+  color:white;
+  background:#071b40;
+  border:1px solid #45618d;
+  border-radius:9px;
+  outline:none;
+}
+
+input::placeholder,textarea::placeholder {
+  color:#91a5c6;
+}
+
+label {
+  display:block;
+  font-size:13px;
+  color:#d6e3fa;
+  margin-top:8px;
+}
+
+.btn {
+  padding:12px 16px;
+  color:white;
+  background:var(--blue);
+  border-radius:9px;
+  font-weight:bold;
+  margin:4px 3px 4px 0;
+}
+
+.btn-green {background:#087b50}
+.btn-red {background:#bd2938}
+.btn-purple {background:#7134c9}
+.btn-gray {background:#425574}
+
+.hidden {
+  display:none !important;
+}
+
+.table-wrap {
+  overflow-x:auto;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  font-size:13px;
+  min-width:450px;
+}
+
+th,td {
+  padding:10px;
+  border-bottom:1px solid var(--line);
+  text-align:left;
+}
+
+th {
+  color:#bcd1f5;
+  background:#0b2048;
+}
+
+.status-lunas {
+  color:var(--green);
+  font-weight:bold;
+}
+
+.status-belum {
+  color:var(--red);
+  font-weight:bold;
+}
+
+.login-box {
+  max-width:420px;
+  margin:55px auto;
+  padding:22px;
+}
+
+.photo {
+  width:75px;
+  height:75px;
+  object-fit:cover;
+  border-radius:50%;
+  border:2px solid #7899d0;
+  background:#173768;
+}
+
+footer {
+  text-align:center;
+  color:var(--muted);
+  font-size:11px;
+  padding:25px;
+}
+
+@media(max-width:480px) {
+  .grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-value {font-size:18px}
+  .menu {grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN LOGIN -->
+<section id="loginPage" class="container">
+  <div class="card login-box">
+    <div style="text-align:center;margin-bottom:20px">
+      <div class="logo" style="margin:auto;width:85px;height:85px">
+        PB
+      </div>
+      <h2 style="margin-top:15px">PB JABBAR JUNIOR</h2>
+      <div class="muted">Sistem Pembukuan dan Administrasi</div>
+    </div>
+
+    <label>Email</label>
+    <input id="loginEmail" type="email" placeholder="Masukkan email">
+
+    <label>Password</label>
+    <input id="loginPassword" type="password" placeholder="Masukkan password">
+
+    <button class="btn" style="width:100%" onclick="login()">
+      MASUK
+    </button>
+
+    <p id="loginMessage" class="muted"></p>
+  </div>
 </section>
-<section id="athletes"><div class="panel"><h3 id="athTitle">Tambah atlet</h3><input type="hidden" id="athId">
-<div class="field"><label>Nama</label><input id="athName"></div><div class="row"><div class="field"><label>Tanggal lahir</label><input id="athBirth" type="date"></div><div class="field"><label>HP orang tua</label><input id="athPhone" inputmode="tel"></div></div>
-<div class="row"><div class="field"><label>Kategori</label><select id="athCat"><option>Pemula</option><option>Pratama</option><option>Prestasi</option><option>Dewasa</option></select></div><div class="field"><label>Status</label><select id="athStatus"><option value="aktif">Aktif</option><option value="nonaktif">Nonaktif</option></select></div></div>
-<div class="field"><label>Status SPP</label><select id="athFree"><option value="paid">Berbayar</option><option value="free">Gratis / FREE</option></select></div><div class="field"><label>Foto Atlet (ambil dari galeri HP)</label><input id="athPhoto" type="file" accept="image/*" capture="environment"><div id="athPhotoPreview" class="muted">Belum ada foto dipilih</div></div>
-<button onclick="saveAthlete()">Simpan atlet</button> <button class="alt" onclick="resetAth()">Batal</button></div>
-<div class="panel"><h3>Daftar atlet</h3><input id="athSearch" placeholder="Cari atlet" oninput="showAthletes()"><div id="athList"></div></div></section>
-<section id="payments"><div class="panel"><h3 id="payTitle">Catat pembayaran SPP</h3><input type="hidden" id="payId"><div class="field"><label>Atlet</label><select id="payAth"></select></div>
-<div class="row"><div class="field"><label>Bulan SPP</label><input id="payMonth" type="month"></div><div class="field"><label>Tanggal bayar</label><input id="payDate" type="date"></div></div>
-<div class="row"><div class="field"><label>Nominal (Rp)</label><input id="payAmount" type="number" min="0"></div><div class="field"><label>Metode</label><select id="payMethod"><option>Tunai</option><option>Transfer</option><option>QRIS</option><option>OVO</option></select></div></div>
-<div class="notice"><b>OVO</b> · 0895360194894 · Tampilkan nomor ini kepada orang tua untuk pembayaran OVO.</div><br>
-<button onclick="savePayment()">Simpan pembayaran</button> <button class="alt" onclick="resetPay()">Batal</button></div>
-<div class="panel"><h3>Status pembayaran per bulan</h3><input id="payListMonth" type="month" onchange="showPayments()"><div id="payStatus"></div><h3>Riwayat transaksi & kwitansi</h3><div id="payList"></div></div></section>
-<section id="expenses"><div class="panel"><h3 id="expTitle">Tambah pengeluaran</h3><input type="hidden" id="expId">
-<div class="row"><div class="field"><label>Tanggal</label><input id="expDate" type="date"></div><div class="field"><label>Kategori</label><select id="expCat"><option>Sewa Lapangan</option><option>Pelatih / Gaji Pelatih</option><option>Shuttlecock / Peralatan</option><option>Konsumsi</option><option>Lainnya</option></select></div></div>
-<div class="field"><label>Jumlah (Rp)</label><input id="expAmount" type="number" min="1"></div><div class="field"><label>Keterangan</label><textarea id="expNote"></textarea></div>
-<button onclick="saveExpense()">Simpan pengeluaran</button> <button class="alt" onclick="resetExp()">Batal</button></div><div class="panel"><h3>Riwayat pengeluaran</h3><div id="expList"></div></div></section>
-<section id="funds"><div class="panel"><h3>Atur persentase</h3><div class="notice">Sewa lapangan tetap Rp600.000/bulan dan di luar pembagian. Tiga persentase harus tepat 100%.</div>
-<div class="row"><div class="field"><label>Gaji pelatih (%)</label><input id="pctCoach" type="number"></div><div class="field"><label>Peralatan (%)</label><input id="pctEquip" type="number"></div><div class="field"><label>Kas klub (%)</label><input id="pctClub" type="number"></div></div><button onclick="savePercent()">Simpan persentase</button><p id="pctMsg" class="muted"></p>
-<h3>Rincian dana per bulan</h3><input id="fundMonth" type="month"><button onclick="showFunds()">Hitung</button><div id="fundResult"></div></div></section>
-<section id="reminders"><div class="panel"><h3>Pengingat WhatsApp tunggakan</h3><p class="notice">Pesan disiapkan otomatis untuk atlet yang belum bayar. Bendahara tetap menekan tombol kirim di WhatsApp. Pengiriman terjadwal tanpa tindakan memerlukan WhatsApp Business Platform/API dan server.</p><label>Bulan tunggakan</label><input id="waMonth" type="month"><button onclick="showReminders()">Periksa tunggakan</button><div id="waList"></div></div></section>
-<section id="reports"><div class="panel"><h3>Laporan bulanan</h3><label>Bulan</label><input id="reportMonth" type="month"><button onclick="showReport()">Tampilkan</button> <button class="alt" onclick="exportCSV()">Unduh CSV</button><div id="report"></div></div></section>
-<section id="settings"><div class="panel"><h3>Pengaturan klub</h3><label>Nama klub</label><input id="setTitle"><label>Alamat</label><input id="setAddress"><label>Nama bendahara</label><input id="setTreasurer"><label>Iuran default (Rp)</label><input id="setFee" type="number"><button onclick="saveSettings()">Simpan pengaturan</button></div>
-<div class="panel"><h3>Ikon klub di samping nama</h3><input id="clubIcon" type="file" accept="image/*"><button onclick="saveIcon()">Simpan ikon</button></div>
-<div class="panel"><h3>Backup / pemulihan</h3><button onclick="backup()">Unduh backup JSON</button><label>Pilih file backup</label><input id="restoreFile" type="file" accept="application/json"><button onclick="restore()">Pulihkan data</button><p class="muted">Pulihkan hanya jika memang ingin mengganti data online saat ini.</p></div>
-<div class="panel"><h3>Sinkronisasi</h3><p id="syncStatus" class="muted"></p><button class="alt" onclick="syncNow()">Sinkronkan sekarang</button></div></section>
-</main><div id="profileOverlay" class="profileOverlay hidden"><div class="profileBox"><div class="row"><h2>Profil Atlet</h2><button class="alt" onclick="closeProfile()">Tutup</button></div><div id="profileContent"></div></div></div></div>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
-<script>
-const firebaseConfig={apiKey:"AIzaSyBJIrp6NNqyaxNcnCjtu6Wav8EaS8nQPV0",authDomain:"pb-jabbar-junior.firebaseapp.com",projectId:"pb-jabbar-junior",storageBucket:"pb-jabbar-junior.firebasestorage.app",messagingSenderId:"927415096445",appId:"1:927415096445:web:54a2ec9a46cff6eb5acd14"};
-let auth,cloud,storage,user,db;
-const $=id=>document.getElementById(id),today=()=>new Date().toISOString().slice(0,10),monthNow=()=>today().slice(0,7),id=()=>crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random(),rp=n=>'Rp'+Math.round(+n||0).toLocaleString('id-ID');
-const empty=()=>({athletes:[],payments:[],expenses:[],settings:{title:'PB JABBAR JUNIOR',address:'',treasurer:'Bendahara',fee:150000,rent:600000,pctCoach:10,pctEquip:20,pctClub:70,icon:''}});
-function norm(){db=db||empty();db.athletes=Array.isArray(db.athletes)?db.athletes:[];db.payments=Array.isArray(db.payments)?db.payments:[];db.expenses=Array.isArray(db.expenses)?db.expenses:[];db.settings={...empty().settings,...(db.settings||{}),rent:600000};db.athletes=db.athletes.map(a=>({...a,id:a.id||id(),photo:a.photo||a.photoUrl||a.image||a.avatar||'',feeType:a.feeType==='free'?'free':'paid'}));db.payments=db.payments.map(p=>({...p,id:p.id||id(),athleteId:p.athleteId||p.athlete_id||'',name:p.name||db.athletes.find(a=>a.id===(p.athleteId||p.athlete_id))?.name||'Atlet',month:p.month||p.period||(p.date||'').slice(0,7),amount:+p.amount||0}));db.expenses=db.expenses.map(x=>({...x,id:x.id||id(),date:x.date||today(),category:x.category||x.name||'Lainnya',amount:+x.amount||0,note:x.note||x.description||''}));}
-function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function saveLocal(){norm();localStorage.setItem('pbjabbar',JSON.stringify(db));if(user){clearTimeout(window.saveTimer);window.saveTimer=setTimeout(syncNow,800)}}
-function merge(a,b){let x=[...(a||[])],seen=new Set(x.map(v=>v.id));(b||[]).forEach(v=>{if(v.id&&!seen.has(v.id)){x.push(v);seen.add(v.id)}});return x;}
-async function loginNow(){try{await auth.signInWithEmailAndPassword($('email').value.trim(),$('password').value)}catch(e){$('loginMsg').textContent='Login gagal: '+e.message}}
-async function logoutNow(){await auth.signOut()}
-async function signedIn(u){user=u;$('login').classList.add('hidden');$('app').classList.remove('hidden');try{
- let local=null;try{local=JSON.parse(localStorage.getItem('pbjabbar')||'null')}catch(e){}
- let ref=cloud.collection('clubs').doc('pb-jabbar-junior'),snap=await ref.get();
- if(snap.exists){let c=snap.data().data||empty();db={...empty(),...c,athletes:merge(c.athletes,local?.athletes),payments:merge(c.payments,local?.payments),expenses:merge(c.expenses,local?.expenses),settings:{...empty().settings,...c.settings}}}
- else db=local||empty();
- norm();localStorage.setItem('pbjabbar',JSON.stringify(db));await ref.set({data:db,updatedAt:firebase.firestore.FieldValue.serverTimestamp(),updatedBy:u.uid});
- $('syncStatus').textContent='Data lama dimuat dan dipertahankan. Sinkronisasi aktif.';render();
- }catch(e){$('syncStatus').textContent='Gagal sinkron online: '+e.message+' — data lokal tidak dihapus.';norm();render();}}
-async function syncNow(){if(!user)return;try{norm();await cloud.collection('clubs').doc('pb-jabbar-junior').set({data:db,updatedAt:firebase.firestore.FieldValue.serverTimestamp(),updatedBy:user.uid});$('syncStatus').textContent='Sinkronisasi berhasil.'}catch(e){$('syncStatus').textContent='Sinkronisasi gagal: '+e.message}}
-firebase.initializeApp(firebaseConfig);auth=firebase.auth();cloud=firebase.firestore();storage=firebase.storage();auth.onAuthStateChanged(u=>{if(u)signedIn(u);else{$('login').classList.remove('hidden');$('app').classList.add('hidden');user=null}});
-$('nav').onclick=e=>{let b=e.target.closest('button[data-tab]');if(!b)return;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('main section').forEach(x=>x.classList.toggle('active',x.id===b.dataset.tab));};
-function render(){norm();$('clubTitle').textContent=db.settings.title;$('payAth').innerHTML=db.athletes.map(a=>`<option value="${esc(a.id)}">${esc(a.name)}${a.feeType==='free'?' — FREE':''}</option>`).join('');['dashMonth','payMonth','payListMonth','fundMonth','waMonth','reportMonth'].forEach(x=>$(x).value||=monthNow());$('payDate').value||=today();$('expDate').value||=today();$('pctCoach').value=db.settings.pctCoach;$('pctEquip').value=db.settings.pctEquip;$('pctClub').value=db.settings.pctClub;$('setTitle').value=db.settings.title;$('setAddress').value=db.settings.address;$('setTreasurer').value=db.settings.treasurer;$('setFee').value=db.settings.fee;showAthletes();showPayments();showExpenses();showDashboard();showFunds();showReport();if(db.settings.icon){let im=document.getElementById('clubIconImg');if(!im){im=document.createElement('img');im.id='clubIconImg';im.style.cssText='width:30px;height:30px;object-fit:cover;border-radius:50%;margin-right:7px';$('clubTitle').before(im)}im.src=db.settings.icon}}
-function showAthletes(){let q=($('athSearch').value||'').toLowerCase();$('athList').innerHTML=db.athletes.filter(a=>(a.name||'').toLowerCase().includes(q)).map(a=>`<div class="item row" style="align-items:center"><div style="flex:0 0 58px">${a.photo?`<img class="photo" src="${a.photo}" alt="Foto ${esc(a.name)}">`:'<div class="photo" style="display:grid;place-items:center">👤</div>'}</div><div style="flex:1"><b>${esc(a.name)}</b><div class="muted">${esc(a.category||'')} · ${esc(a.phone||'')} · ${a.feeType==='free'?'FREE':'Berbayar'} · ${esc(a.status||'aktif')}</div></div><div class="actions"><button onclick="viewAthlete('${a.id}')">Profil</button><button class="alt" onclick="editAth('${a.id}')">Edit</button><button class="del" onclick="delAth('${a.id}')">Hapus</button></div></div>`).join('')||'<p class="muted">Belum ada atlet.</p>'}
-function resetAth(){['athId','athName','athBirth','athPhone','athPhoto'].forEach(x=>$(x).value='');$('athFree').value='paid';$('athTitle').textContent='Tambah atlet';$('athPhotoPreview').textContent='Belum ada foto dipilih'}
-async function compressPhoto(file){return new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>{let im=new Image();im.onload=()=>{let c=document.createElement('canvas'),max=360,scale=Math.min(1,max/Math.max(im.width,im.height));c.width=Math.round(im.width*scale);c.height=Math.round(im.height*scale);c.getContext('2d').drawImage(im,0,0,c.width,c.height);resolve(c.toDataURL('image/jpeg',.68))};im.onerror=reject;im.src=r.result};r.onerror=reject;r.readAsDataURL(file)})}
-$('athPhoto').addEventListener('change',async e=>{let f=e.target.files[0];if(!f)return;try{let d=await compressPhoto(f);$('athPhotoPreview').innerHTML=`<img class="photo" style="width:76px;height:76px" src="${d}"> Foto siap disimpan`}catch(err){alert('Foto tidak dapat dibaca')}});
-async function saveAthlete(){let name=$('athName').value.trim();if(!name)return alert('Nama wajib diisi');let old=db.athletes.find(a=>a.id===$('athId').value),photoFile=$('athPhoto').files[0],photo=old?.photo||'';if(photoFile){let athleteKey=old?.id||id();try{let ref=storage.ref('athlete-photos/'+(user?.uid||'club')+'/'+athleteKey+'.jpg');await ref.put(photoFile,{contentType:photoFile.type||'image/jpeg'});photo=await ref.getDownloadURL()}catch(uploadError){try{photo=await compressPhoto(photoFile)}catch(e){return alert('Gagal memproses foto')}}}let a={...(old||{}),id:old?.id||id(),name,birth:$('athBirth').value,phone:$('athPhone').value,category:$('athCat').value,status:$('athStatus').value,feeType:$('athFree').value,photo};db.athletes=old?db.athletes.map(x=>x.id===old.id?a:x):[...db.athletes,a];resetAth();saveLocal();render()}
-function editAth(k){let a=db.athletes.find(x=>x.id===k);if(!a)return;$('athId').value=a.id;$('athName').value=a.name;$('athBirth').value=a.birth||'';$('athPhone').value=a.phone||'';$('athCat').value=a.category||'Pemula';$('athStatus').value=a.status||'aktif';$('athFree').value=a.feeType||'paid';$('athPhotoPreview').innerHTML=a.photo?`<img class="photo" style="width:76px;height:76px" src="${a.photo}"> Foto tersimpan`:'Belum ada foto';$('athTitle').textContent='Edit atlet'}
-function closeProfile(){$('profileOverlay').classList.add('hidden')}
-function viewAthlete(k){let a=db.athletes.find(x=>x.id===k);if(!a)return;let hist=db.payments.filter(p=>p.athleteId===k).sort((x,y)=>(y.month||'').localeCompare(x.month||''));$('profileContent').innerHTML=`<div class="profileHero">${a.photo?`<img src="${a.photo}">`:'<div class="photo" style="width:96px;height:96px;display:grid;place-items:center;font-size:38px">👤</div>'}<div><h2>${esc(a.name)}</h2><span class="pill">Kategori: ${esc(a.category||'Pemula')}</span><p>${a.feeType==='free'?'FREE / Gratis':'Atlet berbayar'}</p></div></div><div class="panel"><p>Tanggal lahir: <b>${esc(a.birth||'-')}</b></p><p>No HP orang tua: <b>${esc(a.phone||'-')}</b></p><p>Status: <b>${esc(a.status||'aktif')}</b></p></div><div class="panel"><h3>Riwayat Pembayaran</h3>${hist.map(p=>`<div class="item">${esc(p.month)} · <b>${rp(p.amount)}</b> · <span class="green">Lunas</span><div class="muted">${esc(p.method||'')} · ${esc(p.date||'')}</div></div>`).join('')||'<p class="muted">Belum ada riwayat pembayaran.</p>'}</div><button onclick="closeProfile();editAth('${a.id}')">Edit Profil</button>`;$('profileOverlay').classList.remove('hidden')}
-function delAth(k){if(confirm('Hapus atlet? Riwayat transaksi tidak ikut dihapus.')){db.athletes=db.athletes.filter(a=>a.id!==k);saveLocal();render()}}
-function resetPay(){['payId','payAmount'].forEach(x=>$(x).value='');$('payMonth').value=monthNow();$('payDate').value=today();$('payTitle').textContent='Catat pembayaran SPP'}
-function savePayment(){let a=db.athletes.find(x=>x.id===$('payAth').value),m=$('payMonth').value,amt=+ $('payAmount').value,old=db.payments.find(p=>p.id===$('payId').value);if(!a||!m)return alert('Pilih atlet dan bulan');if(a.feeType==='free')return alert('Atlet FREE tidak dicatat sebagai pemasukan.');if(amt<=0)return alert('Nominal harus lebih dari nol.');if(db.payments.some(p=>p.athleteId===a.id&&p.month===m&&p.id!==old?.id))return alert('Pembayaran bulan ini sudah tercatat. Gunakan Edit.');let p={id:old?.id||id(),athleteId:a.id,name:a.name,month:m,date:$('payDate').value||today(),amount:amt,method:$('payMethod').value,receiptNo:old?.receiptNo||('PBJJ-'+today().replace(/-/g,'')+'-'+id().slice(-5).toUpperCase())};db.payments=old?db.payments.map(x=>x.id===old.id?p:x):[...db.payments,p];resetPay();saveLocal();render();alert('Pembayaran disimpan. Kwitansi tersedia pada riwayat transaksi.')}
-function editPay(k){let p=db.payments.find(x=>x.id===k);if(!p)return;$('payId').value=p.id;$('payAth').value=p.athleteId;$('payMonth').value=p.month;$('payDate').value=p.date;$('payAmount').value=p.amount;$('payMethod').value=p.method;$('payTitle').textContent='Edit pembayaran'}
-function delPay(k){if(confirm('Hapus transaksi pembayaran?')){db.payments=db.payments.filter(p=>p.id!==k);saveLocal();render()}}
-function receipt(k){let p=db.payments.find(x=>x.id===k),a=db.athletes.find(x=>x.id===p.athleteId);if(!p)return;let w=window.open('','_blank');if(!w)return alert('Izinkan pop-up untuk kwitansi.');w.document.write(`<html><meta charset="utf-8"><title>Kwitansi ${esc(p.receiptNo)}</title><style>body{font:16px Arial;padding:25px}.paper{max-width:600px;margin:auto;border:2px solid #102b55;padding:25px;border-radius:12px}h2{color:#102b55}.line{padding:12px 0;border-bottom:1px dashed #aaa;display:flex;justify-content:space-between}.amt{font-size:24px;font-weight:bold;color:#102b55}.sign{text-align:right;margin-top:45px}</style><div class="paper"><h2>${esc(db.settings.title)}</h2><p>${esc(db.settings.address)}</p><hr><h3>KWITANSI PEMBAYARAN</h3><p>No: ${esc(p.receiptNo)}</p><div class="line"><span>Nama atlet</span><b>${esc(a?.name||p.name)}</b></div><div class="line"><span>Jenis</span><b>SPP Bulanan</b></div><div class="line"><span>Bulan</span><b>${esc(p.month)}</b></div><div class="line"><span>Tanggal</span><b>${esc(p.date)}</b></div><div class="line"><span>Metode</span><b>${esc(p.method)}</b></div><div class="line"><span>Diterima</span><b class="amt">${rp(p.amount)}</b></div><div class="sign">Bendahara,<br><br><br><b>${esc(db.settings.treasurer)}</b></div><p>Terima kasih.</p><button onclick="window.print()">Cetak / Simpan PDF</button></div></html>`);w.document.close()}
-function showPayments(){let m=$('payListMonth').value||monthNow();$('payStatus').innerHTML=db.athletes.filter(a=>a.status!=='nonaktif').map(a=>{let p=db.payments.find(x=>x.athleteId===a.id&&x.month===m),free=a.feeType==='free';return `<div class="item"><b>${esc(a.name)}</b> <span class="${free||p?'green':'red'}">${free?'FREE':p?'LUNAS':'BELUM BAYAR'}</span></div>`}).join('');$('payList').innerHTML=db.payments.map(p=>`<div class="item"><b>${esc(p.name)}</b> · ${esc(p.month)} · ${rp(p.amount)}<div class="muted">${esc(p.date)} · ${esc(p.method)}</div><div class="actions"><button onclick="receipt('${p.id}')">Kwitansi</button><button onclick="editPay('${p.id}')">Edit</button><button class="del" onclick="delPay('${p.id}')">Hapus</button></div></div>`).join('')||'<p class="muted">Belum ada pembayaran.</p>'}
-function resetExp(){['expId','expAmount','expNote'].forEach(x=>$(x).value='');$('expDate').value=today();$('expTitle').textContent='Tambah pengeluaran'}
-function saveExpense(){let n=+$('expAmount').value;if(n<=0)return alert('Jumlah harus lebih dari nol');let old=db.expenses.find(x=>x.id===$('expId').value),x={id:old?.id||id(),date:$('expDate').value||today(),category:$('expCat').value,amount:n,note:$('expNote').value};db.expenses=old?db.expenses.map(y=>y.id===old.id?x:y):[...db.expenses,x];resetExp();saveLocal();render()}
-function editExp(k){let x=db.expenses.find(y=>y.id===k);$('expId').value=x.id;$('expDate').value=x.date;$('expCat').value=x.category;$('expAmount').value=x.amount;$('expNote').value=x.note;$('expTitle').textContent='Edit pengeluaran'}
-function delExp(k){if(confirm('Hapus pengeluaran?')){db.expenses=db.expenses.filter(x=>x.id!==k);saveLocal();render()}}
-function showExpenses(){$('expList').innerHTML=db.expenses.map(x=>`<div class="item"><b>${esc(x.category)}</b> · ${rp(x.amount)}<div class="muted">${esc(x.date)} · ${esc(x.note)}</div><div class="actions"><button onclick="editExp('${x.id}')">Edit</button><button class="del" onclick="delExp('${x.id}')">Hapus</button></div></div>`).join('')||'<p class="muted">Belum ada pengeluaran.</p>'}
-function finance(m){let ps=db.payments.filter(p=>p.month===m),xs=db.expenses.filter(x=>x.date.slice(0,7)===m),income=ps.reduce((s,p)=>s+p.amount,0),base=Math.max(0,income-600000),out=xs.reduce((s,x)=>s+x.amount,0),sp={rent:0,coach:0,equip:0,club:0};xs.forEach(x=>{let c=x.category.toLowerCase();if(c.includes('sewa'))sp.rent+=x.amount;else if(c.includes('pelatih')||c.includes('gaji'))sp.coach+=x.amount;else if(c.includes('shuttle')||c.includes('peralatan'))sp.equip+=x.amount;else sp.club+=x.amount});return {income,out,base,rent:600000,coach:base*db.settings.pctCoach/100,equip:base*db.settings.pctEquip/100,club:base*db.settings.pctClub/100,sp}}
-function monthRange(end){let arr=[...db.payments.map(p=>p.month),...db.expenses.map(x=>x.date.slice(0,7))].filter(Boolean).sort(),start=arr[0]||end,[y,m]=start.split('-').map(Number),[ey,em]=end.split('-').map(Number),o=[];while(y<ey||y===ey&&m<=em){o.push(`${y}-${String(m).padStart(2,'0')}`);if(++m>12){m=1;y++}if(o.length>240)break}return o}
-function showDashboard(){let m=$('dashMonth').value||monthNow(),f=finance(m),active=db.athletes.filter(a=>a.status!=='nonaktif'),due=active.filter(a=>a.feeType!=='free'&&!db.payments.some(p=>p.athleteId===a.id&&p.month===m));$('stats').innerHTML=[['Atlet aktif',active.length],['Pemasukan bulan ini',rp(f.income)],['Pengeluaran bulan ini',rp(f.out)],['Sisa setelah sewa & alokasi',rp(f.base)]].map(x=>`<div class="stat">${x[0]}<b>${x[1]}</b></div>`).join('');$('arrears').innerHTML=due.map(a=>`<div class="item red">${esc(a.name)} · ${esc(a.phone||'Nomor HP kosong')}</div>`).join('')||'<p class="green">Tidak ada tunggakan.</p>';$('recent').innerHTML=[...db.payments.map(x=>({...x,type:'Pembayaran'})),...db.expenses.map(x=>({...x,type:'Pengeluaran',name:x.category}))].sort((a,b)=>(b.date||'').localeCompare(a.date||'')).slice(0,8).map(x=>`<div class="item">${x.type} · ${esc(x.name)} · ${rp(x.amount)} · ${esc(x.date)}</div>`).join('');let total={income:0,out:0,rent:0,coach:0,equip:0,club:0};monthRange(m).forEach(mm=>{let z=finance(mm);total.income+=z.income;total.out+=z.out;total.rent+=z.rent-z.sp.rent;total.coach+=z.coach-z.sp.coach;total.equip+=z.equip-z.sp.equip;total.club+=z.club-z.sp.club});$('cumulative').innerHTML=[['Total pemasukan',total.income],['Total pengeluaran',total.out],['Saldo sewa lapangan',total.rent],['Saldo pelatih',total.coach],['Saldo peralatan',total.equip],['Saldo kas klub',total.club],['Total saldo pos',total.rent+total.coach+total.equip+total.club]].map(x=>`<div class="stat">${x[0]}<b>${rp(x[1])}</b></div>`).join('')}
-function savePercent(){let a=+$('pctCoach').value,b=+$('pctEquip').value,c=+$('pctClub').value;if(a<0||b<0||c<0||a+b+c!==100){$('pctMsg').textContent='Jumlah persentase harus tepat 100%.';return}Object.assign(db.settings,{pctCoach:a,pctEquip:b,pctClub:c});saveLocal();$('pctMsg').textContent='Persentase tersimpan.';render()}
-function showFunds(){let f=finance($('fundMonth').value||monthNow());$('fundResult').innerHTML=[['Pemasukan',f.income],['Sewa disisihkan',f.rent],['Alokasi pelatih',f.coach],['Alokasi peralatan',f.equip],['Alokasi kas klub',f.club],['Saldo sewa',f.rent-f.sp.rent],['Saldo pelatih',f.coach-f.sp.coach],['Saldo peralatan',f.equip-f.sp.equip],['Saldo kas klub',f.club-f.sp.club]].map(x=>`<div class="item">${x[0]}: <b>${rp(x[1])}</b></div>`).join('')}
-function showReminders(){let m=$('waMonth').value||monthNow(),due=db.athletes.filter(a=>a.status!=='nonaktif'&&a.feeType!=='free'&&!db.payments.some(p=>p.athleteId===a.id&&p.month===m));$('waList').innerHTML=due.map(a=>{let phone=String(a.phone||'').replace(/\D/g,'').replace(/^0/,'62'),msg=`Assalamu’alaikum Bapak/Ibu orang tua ${a.name}. Ini adalah sistem otomatis pengingat pembayaran SPP PB JABBAR JUNIOR bulan ${m}. Jika sudah membayar, mohon abaikan pesan ini. Jika sudah transfer tetapi status belum diperbarui, mohon kirim bukti kepada bendahara. Pembayaran melalui OVO: 0895360194894. Terima kasih.`;return `<div class="item"><b>${esc(a.name)}</b> · ${esc(a.phone||'Nomor HP belum diisi')}<p class="red">BELUM BAYAR</p>${phone?`<a target="_blank" rel="noopener" href="https://wa.me/${phone}?text=${encodeURIComponent(msg)}">Buka WhatsApp</a>`:'<span class="red">Lengkapi nomor HP orang tua.</span>'}</div>`}).join('')||'<p class="green">Tidak ada tunggakan.</p>'}
-function showReport(){let m=$('reportMonth').value||monthNow(),f=finance(m);$('report').innerHTML=`<h3>Laporan ${m}</h3><p>Pemasukan: <b>${rp(f.income)}</b></p><p>Pengeluaran: <b>${rp(f.out)}</b></p><p>Alokasi sewa ${rp(f.rent)}, pelatih ${rp(f.coach)}, peralatan ${rp(f.equip)}, kas klub ${rp(f.club)}</p>`}
-function exportCSV(){let m=$('reportMonth').value||monthNow(),rows=[['Jenis','Tanggal/Bulan','Nama/Kategori','Nominal','Catatan'],...db.payments.filter(x=>x.month===m).map(x=>['Pembayaran',x.date,x.name,x.amount,x.method]),...db.expenses.filter(x=>x.date.startsWith(m)).map(x=>['Pengeluaran',x.date,x.category,x.amount,x.note])],csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n'),a=document.createElement('a'),u=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.href=u;a.download='PB-JABBAR-'+m+'.csv';a.click();URL.revokeObjectURL(u)}
-function saveSettings(){db.settings.title=$('setTitle').value.trim()||'PB JABBAR JUNIOR';db.settings.address=$('setAddress').value;db.settings.treasurer=$('setTreasurer').value;db.settings.fee=+$('setFee').value||150000;saveLocal();render()}
-function readImage(file){return new Promise((ok,no)=>{let r=new FileReader();r.onload=()=>{let im=new Image();im.onload=()=>{let c=document.createElement('canvas'),s=Math.min(1,320/Math.max(im.width,im.height));c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.6))};im.src=r.result};r.onerror=no;r.readAsDataURL(file)})}
-async function saveIcon(){let f=$('clubIcon').files[0];if(!f)return alert('Pilih gambar ikon.');db.settings.icon=await readImage(f);saveLocal();render()}
-function backup(){let a=document.createElement('a'),u=URL.createObjectURL(new Blob([JSON.stringify({version:4,data:db},null,2)],{type:'application/json'}));a.href=u;a.download='backup-PB-JABBAR-'+today()+'.json';a.click();URL.revokeObjectURL(u)}
-async function restore(){let f=$('restoreFile').files[0];if(!f)return alert('Pilih file backup');if(!confirm('Pemulihan akan mengganti data saat ini. Lanjutkan?'))return;try{let x=JSON.parse(await f.text());db=x.data||x;norm();saveLocal();await syncNow();render();alert('Backup dipulihkan.')}catch(e){alert('Backup tidak valid: '+e.message)}}
-</script></body></html>
+
+<!-- APLIKASI UTAMA -->
+<div id="appPage" class="hidden">
+
+<header>
+  <div class="logo">PB</div>
+  <div>
+    <div class="header-title">PB JABBAR JUNIOR</div>
+    <div class="header-sub">Sistem Pembukuan Klub Bulutangkis</div>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- MENU NAVIGASI -->
+<nav class="menu">
+  <button onclick="showPage('dashboardPage')">
+    <span class="menu-icon">📊</span>Dashboard
+  </button>
+  <button onclick="showPage('pendaftaranPage')">
+    <span class="menu-icon">➕</span>Pendaftaran Atlet
+  </button>
+  <button onclick="showPage('profilPage')">
+    <span class="menu-icon">🏸</span>Profil Atlet
+  </button>
+  <button onclick="showPage('sppPage')">
+    <span class="menu-icon">💳</span>SPP Athlete
+  </button>
+  <button onclick="showPage('pengeluaranPage')">
+    <span class="menu-icon">💸</span>Pengeluaran
+  </button>
+  <button onclick="showPage('pembagianPage')">
+    <span class="menu-icon">📈</span>Pembagian Dana
+  </button>
+  <button onclick="showPage('pengaturanPage')">
+    <span class="menu-icon">⚙️</span>Pengaturan
+  </button>
+</nav>
+
+<!-- DASHBOARD: KEUANGAN DAN JUMLAH ATLET SAJA -->
+<section id="dashboardPage" class="page">
+  <div class="card">
+    <h2>Dashboard Keuangan</h2>
+    <div class="grid">
+      <div class="stat">
+        <div class="stat-label">Total Pemasukan</div>
+        <div id="totalIncome" class="stat-value">Rp0</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Total Pengeluaran</div>
+        <div id="totalExpense" class="stat-value">Rp0</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Saldo Klub</div>
+        <div id="totalBalance" class="stat-value">Rp0</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Jumlah Atlet Aktif</div>
+        <div id="totalAthletes" class="stat-value">0</div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Ringkasan Keuangan</h3>
+    <div id="financeSummary" class="muted">
+      Data keuangan akan ditampilkan di sini.
+    </div>
+  </div>
+</section>
+<!-- PENDAFTARAN ATLET -->
+<section id="pendaftaranPage" class="page hidden">
+  <div class="card">
+    <h2>➕ Pendaftaran Atlet</h2>
+
+    <input type="hidden" id="athleteId">
+
+    <label>Nama Atlet</label>
+    <input id="athleteName" placeholder="Nama lengkap atlet">
+
+    <label>Tanggal Lahir</label>
+    <input id="athleteBirth" type="date">
+
+    <label>Nomor HP Orang Tua</label>
+    <input id="athletePhone" type="tel" placeholder="08xxxxxxxxxx">
+
+    <label>Kategori</label>
+    <select id="athleteCategory">
+      <option value="Pemula">Pemula</option>
+      <option value="Prestasi">Prestasi</option>
+    </select>
+
+    <label>Foto Atlet</label>
+    <input id="athletePhoto" type="file" accept="image/*">
+
+    <label>Status Atlet</label>
+    <select id="athleteStatus">
+      <option value="Aktif">Aktif</option>
+      <option value="Nonaktif">Nonaktif</option>
+      <option value="FREE">FREE</option>
+    </select>
+
+    <button class="btn btn-green" onclick="saveAthlete()">
+      SIMPAN ATLET
+    </button>
+    <button class="btn btn-gray" onclick="resetAthleteForm()">
+      BATAL
+    </button>
+  </div>
+</section>
+
+<!-- PROFIL ATLET -->
+<section id="profilPage" class="page hidden">
+  <div class="card">
+    <h2>🏸 Profil Atlet</h2>
+    <input id="searchAthlete" placeholder="Cari nama atlet..."
+      oninput="renderAthletes()">
+    <div id="athleteList"></div>
+  </div>
+</section>
+
+<!-- SPP ATHLETE -->
+<section id="sppPage" class="page hidden">
+  <div class="card">
+    <h2>💳 Pembayaran SPP Athlete</h2>
+
+    <label>Pilih Atlet</label>
+    <select id="paymentAthlete"></select>
+
+    <label>Bulan Pembayaran</label>
+    <input id="paymentMonth" type="month">
+
+    <label>Nominal Pembayaran</label>
+    <input id="paymentAmount" type="number" min="0"
+      placeholder="Contoh: 150000">
+
+    <label>Metode Pembayaran</label>
+    <select id="paymentMethod">
+      <option value="Cash">Cash</option>
+      <option value="Transfer">Transfer</option>
+      <option value="QRIS">QRIS</option>
+      <option value="OVO">OVO</option>
+    </select>
+
+    <label>Tanggal Pembayaran</label>
+    <input id="paymentDate" type="date">
+
+    <button class="btn btn-green" onclick="savePayment()">
+      SIMPAN PEMBAYARAN
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Riwayat Pembayaran dan Tunggakan</h3>
+    <div id="paymentHistory"></div>
+  </div>
+
+  <div class="card">
+    <h3>Pengingat WhatsApp</h3>
+    <p class="muted">
+      Pengingat hanya disiapkan untuk atlet yang belum membayar.
+      Periksa pembayaran terlebih dahulu sebelum mengirim pesan.
+    </p>
+    <button class="btn btn-purple" onclick="sendReminders()">
+      SIAPKAN PENGINGAT WA
+    </button>
+    <div id="reminderList"></div>
+  </div>
+</section>
+
+<!-- PENGELUARAN -->
+<section id="pengeluaranPage" class="page hidden">
+  <div class="card">
+    <h2>💸 Pengeluaran Klub</h2>
+
+    <input type="hidden" id="expenseId">
+
+    <label>Kategori Pengeluaran</label>
+    <select id="expenseCategory">
+      <option value="Shuttlecock">Shuttlecock</option>
+      <option value="Sewa Lapangan">Sewa Lapangan</option>
+      <option value="Pelatih">Pelatih</option>
+      <option value="Konsumsi">Konsumsi</option>
+      <option value="Lainnya">Lainnya</option>
+    </select>
+
+    <label>Tanggal</label>
+    <input id="expenseDate" type="date">
+
+    <label>Nominal</label>
+    <input id="expenseAmount" type="number" min="0"
+      placeholder="Nominal pengeluaran">
+
+    <label>Keterangan</label>
+    <textarea id="expenseDescription"
+      placeholder="Keterangan pengeluaran"></textarea>
+
+    <label>Bukti Pengeluaran (opsional)</label>
+    <input id="expenseProof" type="file" accept="image/*">
+
+    <button class="btn btn-green" onclick="saveExpense()">
+      SIMPAN PENGELUARAN
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Riwayat Pengeluaran</h3>
+    <div id="expenseHistory"></div>
+  </div>
+</section>
+
+<!-- PEMBAGIAN DANA -->
+<section id="pembagianPage" class="page hidden">
+  <div class="card">
+    <h2>📈 Pembagian Dana</h2>
+
+    <p class="muted">
+      Sewa lapangan Rp600.000 dikeluarkan terlebih dahulu.
+      Sisa dana dibagi sesuai persentase berikut.
+    </p>
+
+    <label>Gaji Pelatih (%)</label>
+    <input id="percentCoach" type="number" min="0" max="100"
+      value="10">
+
+    <label>Uang Peralatan (%)</label>
+    <input id="percentEquipment" type="number" min="0" max="100"
+      value="20">
+
+    <label>Kas Klub (%)</label>
+    <input id="percentCash" type="number" min="0" max="100"
+      value="70">
+
+    <div id="percentageTotal" class="muted">
+      Total persentase: 100%
+    </div>
+
+    <button class="btn btn-green" onclick="saveAllocation()">
+      SIMPAN PERSENTASE
+    </button>
+
+    <div id="allocationResult"></div>
+  </div>
+</section>
+
+<!-- PENGATURAN -->
+<section id="pengaturanPage" class="page hidden">
+  <div class="card">
+    <h2>⚙️ Pengaturan Klub</h2>
+
+    <label>Nama Klub</label>
+    <input id="clubName" value="PB JABBAR JUNIOR">
+
+    <label>Alamat Klub</label>
+    <textarea id="clubAddress"
+      placeholder="Masukkan alamat klub"></textarea>
+
+    <label>Nominal SPP Default</label>
+    <input id="defaultSPP" type="number" value="150000">
+
+    <button class="btn btn-green" onclick="saveSettings()">
+      SIMPAN PENGATURAN
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>Akun</h3>
+    <button class="btn btn-red" onclick="logout()">
+      KELUAR
+    </button>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  PB JABBAR JUNIOR · Sistem Administrasi Klub
+</footer>
+
+</div>
+
+<script type="module">
+import { initializeApp }
+  from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+  getAuth,
+  signInWithEmailAndPassword,
+  onAuthStateChanged,
+  signOut
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+import {
+  getFirestore,
+  doc,
+  getDoc,
+  setDoc
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+/* FIREBASE PB JABBAR JUNIOR */
+const firebaseConfig = {
+  apiKey: "AIzaSyBJIrp6NNqyaxNcnCjtu6Wav8EaS8nQPV0",
+  authDomain: "pb-jabbar-junior.firebaseapp.com",
+  projectId: "pb-jabbar-junior",
+  storageBucket: "pb-jabbar-junior.firebasestorage.app",
+  messagingSenderId: "927415096445",
+  appId: "1:927415096445:web:54a2ec9a46cff6eb5acd14"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+const clubRef = doc(db, "clubs", "pb-jabbar-junior");
+
+let data = {};
+let currentUser = null;
+let editingAthleteId = null;
+let editingPaymentId = null;
+let editingExpenseId = null;
+
+const $ = id => document.getElementById(id);
+
+const rupiah = n => "Rp" +
+  Number(n || 0).toLocaleString("id-ID");
+
+const today = () => new Date().toISOString().slice(0,10);
+
+const newId = () =>
+  Date.now().toString(36) +
+  Math.random().toString(36).slice(2,8);
+
+/* DATA DEFAULT TANPA MENGHAPUS PROPERTI LAMA */
+function prepareData(oldData) {
+  const d = oldData && typeof oldData === "object"
+    ? oldData : {};
+
+  if (!Array.isArray(d.athletes)) d.athletes = [];
+  if (!Array.isArray(d.payments)) d.payments = [];
+  if (!Array.isArray(d.expenses)) d.expenses = [];
+
+  if (!d.settings || typeof d.settings !== "object") {
+    d.settings = {};
+  }
+
+  if (!d.allocation || typeof d.allocation !== "object") {
+    d.allocation = {
+      coach:10,
+      equipment:20,
+      cash:70
+    };
+  }
+
+  return d;
+}
+
+/* BACA DATA FIREBASE */
+async function loadData() {
+  const snap = await getDoc(clubRef);
+
+  if (snap.exists()) {
+    const saved = snap.data();
+    data = prepareData(saved.data);
+  } else {
+    data = prepareData({});
+  }
+
+  renderAll();
+}
+
+/* SIMPAN TANPA MENGGANTI FIELD LAIN DI DOKUMEN */
+async function saveData() {
+  try {
+    await setDoc(clubRef, {data:data}, {merge:true});
+    renderAll();
+    return true;
+  } catch (err) {
+    alert("Gagal menyimpan: " + err.message);
+    return false;
+  }
+}
+
+/* LOGIN */
+window.login = async function() {
+  const email = $("loginEmail").value.trim();
+  const password = $("loginPassword").value;
+
+  if (!email || !password) {
+    $("loginMessage").textContent =
+      "Masukkan email dan password.";
+    return;
+  }
+
+  try {
+    await signInWithEmailAndPassword(auth,email,password);
+  } catch (err) {
+    $("loginMessage").textContent =
+      "Login gagal: " + err.message;
+  }
+};
+
+window.logout = async function() {
+  await signOut(auth);
+};
+
+/* STATUS LOGIN */
+onAuthStateChanged(auth, async user => {
+  currentUser = user;
+
+  if (user) {
+    $("loginPage").classList.add("hidden");
+    $("appPage").classList.remove("hidden");
+
+    try {
+      await loadData();
+    } catch (err) {
+      alert("Tidak dapat membaca data Firebase: " + err.message);
+    }
+  } else {
+    $("appPage").classList.add("hidden");
+    $("loginPage").classList.remove("hidden");
+  }
+});
+
+/* NAVIGASI */
+window.showPage = function(pageId) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.add("hidden");
+  });
+
+  $(pageId).classList.remove("hidden");
+  renderAll();
+};
+
+/* FUNGSI BANTU */
+function getValue(id) {
+  return $(id).value.trim();
+}
+
+function setValue(id,value) {
+  $(id).value = value ?? "";
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, ch => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[ch]);
+}
+
+/* SIMPAN ATLET: EDIT BERDASARKAN ID */
+window.saveAthlete = async function() {
+  const name = getValue("athleteName");
+
+  if (!name) {
+    alert("Nama atlet wajib diisi.");
+    return;
+  }
+
+  const id = editingAthleteId ||
+    getValue("athleteId") || newId();
+
+  const old = data.athletes.find(a => a.id === id) || {};
+
+  const athlete = {
+    ...old,
+    id,
+    name,
+    birth:getValue("athleteBirth"),
+    phone:getValue("athletePhone"),
+    category:getValue("athleteCategory"),
+    status:getValue("athleteStatus"),
+    updatedAt:new Date().toISOString()
+  };
+
+  const file = $("athletePhoto").files[0];
+
+  if (file) {
+    alert(
+      "Data foto belum disimpan ke Firebase Storage. " +
+      "Data biodata akan disimpan tanpa mengubah foto lama."
+    );
+  }
+
+  const index = data.athletes.findIndex(a => a.id === id);
+
+  if (index >= 0) {
+    data.athletes[index] = athlete;
+  } else {
+    athlete.createdAt = new Date().toISOString();
+    data.athletes.push(athlete);
+  }
+
+  if (await saveData()) {
+    resetAthleteForm();
+    alert("Data atlet berhasil disimpan.");
+  }
+};
+
+window.resetAthleteForm = function() {
+  editingAthleteId = null;
+  $("athleteId").value = "";
+  $("athleteName").value = "";
+  $("athleteBirth").value = "";
+  $("athletePhone").value = "";
+  $("athleteCategory").value = "Pemula";
+  $("athleteStatus").value = "Aktif";
+  $("athletePhoto").value = "";
+};
+
+/* EDIT ATLET */
+window.editAthlete = function(id) {
+  const a = data.athletes.find(x => x.id === id);
+  if (!a) return;
+
+  editingAthleteId = id;
+  setValue("athleteId",a.id);
+  setValue("athleteName",a.name);
+  setValue("athleteBirth",a.birth);
+  setValue("athletePhone",a.phone);
+  setValue("athleteCategory",a.category);
+  setValue("athleteStatus",a.status);
+
+  showPage("pendaftaranPage");
+};
+
+/* HAPUS ATLET */
+window.deleteAthlete = async function(id) {
+  if (!confirm("Hapus atlet ini? Riwayat pembayarannya juga akan tetap tersimpan.")) {
+    return;
+  }
+
+  data.athletes = data.athletes.filter(a => a.id !== id);
+  await saveData();
+};
+
+/* TAMPILKAN DAFTAR ATLET */
+window.renderAthletes = function() {
+  const keyword = getValue("searchAthlete").toLowerCase();
+
+  const list = data.athletes.filter(a =>
+    String(a.name || "").toLowerCase().includes(keyword)
+  );
+
+  $("athleteList").innerHTML = list.length
+    ? list.map(a => `
+      <div class="card">
+        <h3>${escapeHTML(a.name)}</h3>
+        <div class="muted">
+          ${escapeHTML(a.category)} ·
+          ${escapeHTML(a.status)}
+        </div>
+        <p class="muted">
+          Tanggal lahir: ${escapeHTML(a.birth || "-")}<br>
+          HP orang tua: ${escapeHTML(a.phone || "-")}
+        </p>
+        <button class="btn" onclick="editAthlete('${a.id}')">
+          EDIT
+        </button>
+        <button class="btn btn-red"
+          onclick="deleteAthlete('${a.id}')">
+          HAPUS
+        </button>
+      </div>
+    `).join("")
+    : '<p class="muted">Belum ada data atlet.</p>';
+
+  const select = $("paymentAthlete");
+  const selected = select.value;
+
+  select.innerHTML = data.athletes.map(a =>
+    `<option value="${escapeHTML(a.id)}">${
+      escapeHTML(a.name)
+    }</option>`
+  ).join("");
+
+  if (data.athletes.some(a => a.id === selected)) {
+    select.value = selected;
+  }
+};/* SIMPAN PEMBAYARAN */
+window.savePayment = async function() {
+  const athleteId = getValue("paymentAthlete");
+  const month = getValue("paymentMonth");
+  const amount = Number(getValue("paymentAmount"));
+
+  if (!athleteId || !month || amount <= 0) {
+    alert("Lengkapi atlet, bulan, dan nominal pembayaran.");
+    return;
+  }
+
+  const id = editingPaymentId || newId();
+  const old = data.payments.find(p => p.id === id) || {};
+
+  const payment = {
+    ...old,
+    id,
+    athleteId,
+    month,
+    amount,
+    method:getValue("paymentMethod"),
+    date:getValue("paymentDate") || today(),
+    status:"LUNAS",
+    updatedAt:new Date().toISOString()
+  };
+
+  const index = data.payments.findIndex(p => p.id === id);
+
+  if (index >= 0) {
+    data.payments[index] = payment;
+  } else {
+    data.payments.push(payment);
+  }
+
+  if (await saveData()) {
+    editingPaymentId = null;
+    $("paymentAmount").value = "";
+    $("paymentDate").value = today();
+    alert("Pembayaran berhasil disimpan.");
+  }
+};
+
+/* EDIT PEMBAYARAN */
+window.editPayment = function(id) {
+  const p = data.payments.find(x => x.id === id);
+  if (!p) return;
+
+  editingPaymentId = id;
+  $("paymentAthlete").value = p.athleteId;
+  $("paymentMonth").value = p.month;
+  $("paymentAmount").value = p.amount;
+  $("paymentMethod").value = p.method;
+  $("paymentDate").value = p.date;
+
+  showPage("sppPage");
+};
+
+/* HAPUS PEMBAYARAN */
+window.deletePayment = async function(id) {
+  if (!confirm("Hapus catatan pembayaran ini?")) return;
+
+  data.payments = data.payments.filter(p => p.id !== id);
+  await saveData();
+};
+
+/* NAMA ATLET */
+function athleteName(id) {
+  const a = data.athletes.find(x => x.id === id);
+  return a ? a.name : "Atlet tidak ditemukan";
+}
+
+/* RIWAYAT PEMBAYARAN */
+function renderPayments() {
+  const rows = [...data.payments].sort((a,b) =>
+    String(b.date || "").localeCompare(String(a.date || ""))
+  );
+
+  $("paymentHistory").innerHTML = rows.length
+    ? `<div class="table-wrap"><table>
+      <tr>
+        <th>Atlet</th><th>Bulan</th><th>Nominal</th>
+        <th>Metode</th><th>Tanggal</th><th>Aksi</th>
+      </tr>
+      ${rows.map(p => `
+        <tr>
+          <td>${escapeHTML(athleteName(p.athleteId))}</td>
+          <td>${escapeHTML(p.month)}</td>
+          <td>${rupiah(p.amount)}</td>
+          <td>${escapeHTML(p.method)}</td>
+          <td>${escapeHTML(p.date)}</td>
+          <td>
+            <button class="btn" onclick="editPayment('${p.id}')">Edit</button>
+            <button class="btn btn-purple" onclick="receipt('${p.id}')">Kwitansi</button>
+            <button class="btn btn-red" onclick="deletePayment('${p.id}')">Hapus</button>
+          </td>
+        </tr>
+      `).join("")}
+    </table></div>`
+    : '<p class="muted">Belum ada pembayaran.</p>';
+}
+
+/* KWITANSI PEMBAYARAN */
+window.receipt = function(id) {
+  const p = data.payments.find(x => x.id === id);
+  if (!p) return;
+
+  const club = data.settings.clubName || "PB JABBAR JUNIOR";
+
+  const content = `
+    <html><head><title>Kwitansi Pembayaran</title>
+    <style>
+      body{font-family:Arial;padding:30px;color:#111}
+      .receipt{max-width:500px;margin:auto;border:2px solid #172d59;padding:25px}
+      h2{text-align:center}
+      table{width:100%;margin-top:20px}
+      td{padding:8px;border-bottom:1px solid #ddd}
+      .sign{margin-top:45px;text-align:right}
+    </style></head><body>
+    <div class="receipt">
+      <h2>${escapeHTML(club)}</h2>
+      <p style="text-align:center">KWITANSI PEMBAYARAN SPP</p>
+      <hr>
+      <p>No. Kwitansi: PB-${escapeHTML(p.id.slice(-8))}</p>
+      <table>
+        <tr><td>Nama Atlet</td><td>${escapeHTML(athleteName(p.athleteId))}</td></tr>
+        <tr><td>Bulan</td><td>${escapeHTML(p.month)}</td></tr>
+        <tr><td>Nominal</td><td>${rupiah(p.amount)}</td></tr>
+        <tr><td>Metode</td><td>${escapeHTML(p.method)}</td></tr>
+        <tr><td>Tanggal</td><td>${escapeHTML(p.date)}</td></tr>
+      </table>
+      <h3 style="text-align:center;margin-top:25px">LUNAS</h3>
+      <div class="sign">Bendahara<br><br><br>(________________)</div>
+    </div>
+    <script>window.onload=()=>window.print();<\/script>
+    </body></html>
+  `;
+
+  const w = window.open("","_blank");
+  if (!w) {
+    alert("Izinkan pop-up untuk mencetak kwitansi.");
+    return;
+  }
+  w.document.write(content);
+  w.document.close();
+};
+
+/* DAFTAR TUNGGAKAN BULAN BERJALAN */
+function renderArrears() {
+  const month = new Date().toISOString().slice(0,7);
+
+  const unpaid = data.athletes.filter(a =>
+    a.status === "Aktif" &&
+    !data.payments.some(p =>
+      p.athleteId === a.id && p.month === month
+    )
+  );
+
+  $("reminderList").innerHTML = unpaid.length
+    ? unpaid.map(a => `
+      <div class="card">
+        <b>${escapeHTML(a.name)}</b>
+        <div class="muted">Belum bayar bulan ${month}</div>
+        <div class="muted">HP: ${escapeHTML(a.phone || "-")}</div>
+      </div>
+    `).join("")
+    : '<p class="muted">Tidak ada tunggakan bulan ini.</p>';
+}
+
+/* SIAPKAN PESAN WHATSAPP */
+window.sendReminders = function() {
+  const month = new Date().toISOString().slice(0,7);
+
+  const unpaid = data.athletes.filter(a =>
+    a.status === "Aktif" &&
+    a.phone &&
+    !data.payments.some(p =>
+      p.athleteId === a.id && p.month === month
+    )
+  );
+
+  if (!unpaid.length) {
+    alert("Tidak ada atlet yang perlu diingatkan.");
+    return;
+  }
+
+  const a = unpaid[0];
+
+  const phone = a.phone.replace(/\D/g,"").replace(/^0/,"62");
+
+  const message =
+    `Assalamu'alaikum, orang tua dari ${a.name}.\n\n` +
+    `Ini adalah sistem pengingat otomatis PB JABBAR JUNIOR.\n` +
+    `Kami mengingatkan pembayaran SPP bulan ${month}.\n\n` +
+    `Pembayaran dapat dilakukan melalui OVO:\n` +
+    `0895360194894\n\n` +
+    `Jika sudah membayar, silakan abaikan pesan ini. Terima kasih.`;
+
+  window.open(
+    "https://wa.me/" + phone + "?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+
+  alert(
+    "WhatsApp dibuka untuk satu atlet. " +
+    "Periksa pesan sebelum mengirim. " +
+    "Ulangi untuk atlet berikutnya."
+  );
+};
+
+/* SIMPAN PENGELUARAN */
+window.saveExpense = async function() {
+  const amount = Number(getValue("expenseAmount"));
+
+  if (amount <= 0) {
+    alert("Nominal pengeluaran harus lebih dari nol.");
+    return;
+  }
+
+  const id = editingExpenseId || newId();
+  const old = data.expenses.find(e => e.id === id) || {};
+
+  const expense = {
+    ...old,
+    id,
+    category:getValue("expenseCategory"),
+    date:getValue("expenseDate") || today(),
+    amount,
+    description:getValue("expenseDescription"),
+    updatedAt:new Date().toISOString()
+  };
+
+  const index = data.expenses.findIndex(e => e.id === id);
+
+  if (index >= 0) {
+    data.expenses[index] = expense;
+  } else {
+    data.expenses.push(expense);
+  }
+
+  if (await saveData()) {
+    editingExpenseId = null;
+    $("expenseAmount").value = "";
+    $("expenseDescription").value = "";
+    alert("Pengeluaran berhasil disimpan.");
+  }
+};
+
+/* EDIT PENGELUARAN */
+window.editExpense = function(id) {
+  const e = data.expenses.find(x => x.id === id);
+  if (!e) return;
+
+  editingExpenseId = id;
+  $("expenseCategory").value = e.category;
+  $("expenseDate").value = e.date;
+  $("expenseAmount").value = e.amount;
+  $("expenseDescription").value = e.description;
+
+  showPage("pengeluaranPage");
+};
+
+/* HAPUS PENGELUARAN */
+window.deleteExpense = async function(id) {
+  if (!confirm("Hapus pengeluaran ini?")) return;
+
+  data.expenses = data.expenses.filter(e => e.id !== id);
+  await saveData();
+};
+
+/* RIWAYAT PENGELUARAN */
+function renderExpenses() {
+  $("expenseHistory").innerHTML = data.expenses.length
+    ? `<div class="table-wrap"><table>
+      <tr><th>Tanggal</th><th>Kategori</th><th>Nominal</th><th>Keterangan</th><th>Aksi</th></tr>
+      ${data.expenses.map(e => `
+        <tr>
+          <td>${escapeHTML(e.date)}</td>
+          <td>${escapeHTML(e.category)}</td>
+          <td>${rupiah(e.amount)}</td>
+          <td>${escapeHTML(e.description)}</td>
+          <td>
+            <button class="btn" onclick="editExpense('${e.id}')">Edit</button>
+            <button class="btn btn-red" onclick="deleteExpense('${e.id}')">Hapus</button>
+          </td>
+        </tr>
+      `).join("")}
+    </table></div>`
+    : '<p class="muted">Belum ada pengeluaran.</p>';
+}
+
+/* PEMBAGIAN DANA */
+window.saveAllocation = async function() {
+  const coach = Number(getValue("percentCoach"));
+  const equipment = Number(getValue("percentEquipment"));
+  const cash = Number(getValue("percentCash"));
+
+  if ([coach,equipment,cash].some(n => n < 0 || n > 100) ||
+      coach + equipment + cash !== 100) {
+    alert("Total persentase harus tepat 100%.");
+    return;
+  }
+
+  data.allocation = {coach,equipment,cash};
+
+  if (await saveData()) {
+    alert("Persentase pembagian berhasil disimpan.");
+  }
+};
+
+/* PENGATURAN */
+window.saveSettings = async function() {
+  data.settings = {
+    ...data.settings,
+    clubName:getValue("clubName"),
+    address:getValue("clubAddress"),
+    defaultSPP:Number(getValue("defaultSPP") || 0)
+  };
+
+  if (await saveData()) {
+    alert("Pengaturan berhasil disimpan.");
+  }
+};
+
+/* HITUNG RINGKASAN KEUANGAN */
+function renderDashboard() {
+  const income = data.payments.reduce(
+    (sum,p) => sum + Number(p.amount || 0),0
+  );
+
+  const expense = data.expenses.reduce(
+    (sum,e) => sum + Number(e.amount || 0),0
+  );
+
+  const balance = income - expense;
+
+  $("totalIncome").textContent = rupiah(income);
+  $("totalExpense").textContent = rupiah(expense);
+  $("totalBalance").textContent = rupiah(balance);
+
+  $("totalAthletes").textContent =
+    data.athletes.filter(a => a.status === "Aktif").length;
+
+  $("financeSummary").innerHTML =
+    "Pemasukan: " + rupiah(income) + "<br>" +
+    "Pengeluaran: " + rupiah(expense) + "<br>" +
+    "Saldo: " + rupiah(balance);
+}
+
+/* HASIL ALOKASI */
+function renderAllocation() {
+  const a = data.allocation || {
+    coach:10,equipment:20,cash:70
+  };
+
+  $("percentCoach").value = a.coach;
+  $("percentEquipment").value = a.equipment;
+  $("percentCash").value = a.cash;
+
+  const income = data.payments.reduce(
+    (s,p) => s + Number(p.amount || 0),0
+  );
+
+  const remaining = Math.max(0,income - 600000);
+
+  $("percentageTotal").textContent =
+    "Total persentase: " +
+    (Number(a.coach) + Number(a.equipment) + Number(a.cash)) + "%";
+
+  $("allocationResult").innerHTML = `
+    <hr>
+    <p>Sewa lapangan: ${rupiah(600000)}</p>
+    <p>Sisa dana: ${rupiah(remaining)}</p>
+    <p>Gaji pelatih (${a.coach}%): ${rupiah(remaining*a.coach/100)}</p>
+    <p>Peralatan (${a.equipment}%): ${rupiah(remaining*a.equipment/100)}</p>
+    <p>Kas klub (${a.cash}%): ${rupiah(remaining*a.cash/100)}</p>
+  `;
+}
+
+/* RENDER SEMUA HALAMAN */
+function renderAll() {
+  renderDashboard();
+  renderAthletes();
+  renderPayments();
+  renderExpenses();
+  renderArrears();
+  renderAllocation();
+
+  if (data.settings) {
+    $("clubName").value =
+      data.settings.clubName || "PB JABBAR JUNIOR";
+    $("clubAddress").value =
+      data.settings.address || "";
+    $("defaultSPP").value =
+      data.settings.defaultSPP || 150000;
+  }
+}
+
+/* NILAI AWAL */
+$("paymentDate").value = today();
+$("expenseDate").value = today();
+$("paymentMonth").value = new Date().toISOString().slice(0,7);
+
+</script>
+
+</body>
+</html>
+ 
